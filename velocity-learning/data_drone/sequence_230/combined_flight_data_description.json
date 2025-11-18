@@ -1,0 +1,16 @@
+{
+    "columns_name(width)": [
+        "ts_us(1)",
+        "gyr_world(3)",
+        "acc_world(3)",
+        "qxyzw_World_Device(4)",
+        "pos_World_Device(3)",
+        "vel_World(3)",
+        "cov_World(9)",
+        "vel_World_gt(3)"
+    ],
+    "num_rows": 20009,
+    "approximate_frequency_hz": 80.0,
+    "t_start_us": 0.0,
+    "t_end_us": 250100000.0
+}
